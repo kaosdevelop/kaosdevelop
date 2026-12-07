@@ -146,6 +146,3 @@ Open an issue or reach me on GitHub.
 
 ---
 
-<p align="center">
-  <sub>“Artífexión” — creating with logic and sensitivity.</sub>
-</p>
